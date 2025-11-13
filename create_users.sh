@@ -1,5 +1,4 @@
-#!/bin/bash
-# Simple User Management Script
+
 # Usage: sudo ./create_users.sh employees.txt
 
 INPUT_FILE=$1
